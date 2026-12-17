@@ -1,0 +1,233 @@
+/* Top Bar (Dark Charcoal) */
+#panel {
+  background-color: #1c1c1e;
+  color: #f5f4f0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: none;
+}
+
+#panel .panel-button {
+  color: #f5f4f0;
+  font-weight: 600;
+}
+
+#panel .panel-button:hover,
+#panel .panel-button:active,
+#panel .panel-button:checked {
+  background-color: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+}
+
+/* Transparent Outer Popover Wrapper (Removes the sharp square outer box) */
+.popup-menu-boxpointer,
+.candidate-popup-boxpointer {
+  -arrow-rise: 6px;
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Calendar & Quick Settings Popups (Warm Parchment matching Nautilus) */
+.popup-menu-content,
+.quick-settings {
+  background-color: #dfd9ce;
+  color: #262625;
+  border-radius: 14px;
+  border: 1px solid rgba(38, 38, 37, 0.18);
+  box-shadow: 0 4px 12px rgba(38, 38, 37, 0.15);
+}
+
+.popup-menu-item {
+  color: #262625;
+  border-radius: 9px;
+}
+
+.popup-menu-item:hover,
+.popup-menu-item:focus,
+.popup-menu-item:active {
+  background-color: #ccc6bb;
+  color: #262625;
+}
+
+.popup-separator-menu-item .popup-separator-menu-item-separator {
+  background-color: rgba(38, 38, 37, 0.15);
+}
+
+/* Calendar Left Side (Notifications & DND) */
+.message-list,
+.message-list-sections,
+.message-list-placeholder {
+  color: #5c5b57;
+}
+
+.message,
+.message-media-control {
+  background-color: #d8d3c8;
+  color: #262625;
+  border-radius: 10px;
+  border: 1px solid rgba(38, 38, 37, 0.12);
+}
+
+.message:hover {
+  background-color: #ccc6bb;
+}
+
+.toggle-switch {
+  border-radius: 999px;
+  background-color: #c2bcb0;
+}
+
+.toggle-switch:checked {
+  background-color: #2b79a2;
+}
+
+.message-list-controls .dnd-button {
+  border-radius: 999px;
+}
+
+/* Calendar Right Side (Date, Grid, Events, World Clocks, Weather) */
+.calendar,
+.datemenu-today-button,
+.events-button,
+.world-clocks-button,
+.weather-button {
+  background-color: #d8d3c8 !important;
+  color: #262625 !important;
+  border-radius: 10px !important;
+  border: 1px solid rgba(38, 38, 37, 0.12) !important;
+  box-shadow: none !important;
+}
+
+.datemenu-today-button:hover,
+.events-button:hover,
+.world-clocks-button:hover,
+.weather-button:hover {
+  background-color: #ccc6bb !important;
+}
+
+.datemenu-today-button .day-label,
+.datemenu-today-button .date-label,
+.calendar .calendar-month-header .calendar-month-label {
+  color: #262625 !important;
+  background-color: transparent !important;
+}
+
+.calendar .calendar-day-heading {
+  color: #5c5b57 !important;
+  background-color: transparent !important;
+}
+
+.calendar .calendar-month-header .pager-button {
+  background-color: #ccc6bb !important;
+  color: #262625 !important;
+  border-radius: 999px !important;
+}
+
+.calendar .calendar-month-header .pager-button:hover,
+.calendar .calendar-month-header .pager-button:focus {
+  background-color: #c2bcb0 !important;
+  color: #262625 !important;
+}
+
+/* Calendar Day Circles */
+.calendar .calendar-day {
+  background-color: transparent !important;
+  color: #262625 !important;
+  border-radius: 999px !important;
+}
+
+.calendar .calendar-day:hover,
+.calendar .calendar-day:focus {
+  background-color: #ccc6bb !important;
+  color: #262625 !important;
+}
+
+.calendar .calendar-day.calendar-weekend {
+  color: #5c5b57 !important;
+}
+
+.calendar .calendar-day.calendar-other-month {
+  color: rgba(38, 38, 37, 0.4) !important;
+}
+
+.calendar .calendar-day.calendar-today,
+.calendar .calendar-day.calendar-today:hover,
+.calendar .calendar-day.calendar-today:selected {
+  background-color: #2b79a2 !important;
+  color: #f5f4f0 !important;
+}
+
+.calendar .calendar-week-number {
+  background-color: rgba(38, 38, 37, 0.08) !important;
+  color: #5c5b57 !important;
+  border-radius: 4px !important;
+}
+
+/* Quick Settings Toggles & Sliders */
+.quick-toggle,
+.quick-menu-toggle {
+  border-radius: 999px;
+}
+
+.quick-toggle,
+.quick-menu-toggle .quick-toggle {
+  background-color: #ccc6bb;
+  color: #262625;
+}
+
+.quick-toggle:hover,
+.quick-menu-toggle .quick-toggle:hover {
+  background-color: #c2bcb0;
+}
+
+.quick-toggle:checked,
+.quick-menu-toggle .quick-toggle:checked {
+  background-color: #2b79a2;
+  color: #f5f4f0;
+}
+
+.quick-menu-toggle .quick-toggle-arrow {
+  background-color: #ccc6bb;
+  color: #262625;
+  border-left: 1px solid rgba(38, 38, 37, 0.15);
+}
+
+.quick-menu-toggle .quick-toggle-arrow:checked {
+  background-color: #2b79a2;
+  color: #f5f4f0;
+  border-left: 1px solid rgba(245, 244, 240, 0.25);
+}
+
+.slider {
+  -barlevel-height: 6px;
+  -barlevel-background-color: #c2bcb0;
+  -barlevel-active-background-color: #2b79a2;
+  -slider-handle-radius: 7px;
+  color: #2b79a2;
+}
+
+/* Dash / Dock */
+#dash .dash-background {
+  background-color: rgba(201, 195, 184, 0.92);
+  border-radius: 16px;
+  border: 1px solid rgba(38, 38, 37, 0.15);
+}
+
+/* Search Bar & OSD */
+.search-entry,
+.osd-window,
+.modal-dialog {
+  background-color: #dfd9ce;
+  color: #262625;
+  border-radius: 14px;
+  border: 1px solid rgba(38, 38, 37, 0.2);
+}
+
+.search-entry {
+  border-radius: 999px;
+}
+
+.search-entry:focus {
+  border-color: #2b79a2;
+}
+
